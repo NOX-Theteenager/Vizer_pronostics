@@ -1,388 +1,16 @@
 {
-  "generated_at": "2026-12-13T08:24:11+00:00",
-  "n_games": 4,
+  "generated_at": "2026-12-13T22:42:11+00:00",
+  "n_games": 8,
   "models_trained_at": "2026-12-07T14:48:35+00:00",
   "model_version": "v2026.12.07",
   "withheld_markets": [
     {
       "market": "total",
       "side": "under",
-      "reason": "216 paris sur 224 du même côté (« under »), et le modèle annonce 0.74 de moins que ce qui arrive (3.6 écarts-types) : le décalage de niveau explique le sens des paris."
+      "reason": "212 paris sur 220 du même côté (« under »), et le modèle annonce 0.67 de moins que ce qui arrive (3.2 écarts-types) : le décalage de niveau explique le sens des paris."
     }
   ],
   "games": [
-    {
-      "home": "CAR",
-      "away": "BOS",
-      "commence_time": "2026-12-13T18:10:00Z",
-      "predictions": {
-        "btts": {
-          "probabilities": {
-            "yes": 0.8852951608902024,
-            "no": 0.11470483910979756
-          },
-          "expected_value": null,
-          "confidence": "high",
-          "metadata": {
-            "model": "poisson_independent",
-            "lambda_home": 3.5779168605804443,
-            "lambda_away": 2.416151285171509,
-            "p_home_scores": 0.972066172253974,
-            "p_away_scores": 0.91073548916678,
-            "home_team": "CAR",
-            "away_team": "BOS"
-          }
-        },
-        "exact_score": {
-          "probabilities": {
-            "3-2": 0.1276104665627967,
-            "4-2": 0.11414490997539178,
-            "2-2": 0.1069984056662187,
-            "3-1": 0.10563118902857803,
-            "3-3": 0.10277539759567901,
-            "4-1": 0.09448490305712731,
-            "4-3": 0.09193045697760967,
-            "2-1": 0.08856929309260823,
-            "2-3": 0.08617477845391223,
-            "5-2": 0.08168019959007827
-          },
-          "expected_value": null,
-          "confidence": "high",
-          "metadata": {
-            "model": "poisson_independent",
-            "lambda_home": 3.5779168605804443,
-            "lambda_away": 2.416151285171509,
-            "top_score": "3-2",
-            "top_proba": 0.1276104665627967,
-            "top_n": 10,
-            "home_team": "CAR",
-            "away_team": "BOS"
-          }
-        },
-        "goal_intervals": {
-          "probabilities": {
-            "0-2": 0.06223399307752046,
-            "3-4": 0.2236172864326387,
-            "5-6": 0.3214042950322595,
-            "7-8": 0.24059382331573864,
-            "9+": 0.15215060214184276
-          },
-          "expected_value": 5.994068145751953,
-          "confidence": "medium",
-          "metadata": {
-            "model": "poisson_independent",
-            "lambda_home": 3.5779168605804443,
-            "lambda_away": 2.416151285171509,
-            "lambda_total": 5.994068145751953,
-            "modal_bucket": "5-6",
-            "modal_proba": 0.3214042950322595,
-            "home_team": "CAR",
-            "away_team": "BOS"
-          }
-        },
-        "moneyline": {
-          "probabilities": {
-            "home": 0.6527599096298218,
-            "away": 0.3472400903701782
-          },
-          "expected_value": null,
-          "confidence": "high",
-          "metadata": {
-            "home_team": "CAR",
-            "away_team": "BOS",
-            "temperature": 1.0027519068934918,
-            "best_model": "XGB",
-            "engine": "NHLMoneylineEngine"
-          }
-        },
-        "p1_btts": {
-          "probabilities": {
-            "yes": 0.32453441486800044,
-            "no": 0.6754655851319995
-          },
-          "expected_value": null,
-          "confidence": "medium",
-          "metadata": {
-            "model": "poisson_p1_independent",
-            "mode": "dedicated",
-            "lambda_p1_home": 0.9576135277748108,
-            "lambda_p1_away": 0.7479776740074158,
-            "p_p1_home_scores": 0.6161922595841229,
-            "p_p1_away_scores": 0.5266772015069345,
-            "home_team": "CAR",
-            "away_team": "BOS"
-          }
-        },
-        "p1_total": {
-          "probabilities": {
-            "over_1.5": 0.5084888993889285,
-            "under_1.5": 0.4915111006110715
-          },
-          "expected_value": 1.7055912017822266,
-          "confidence": "low",
-          "metadata": {
-            "model": "poisson_p1_independent",
-            "mode": "dedicated",
-            "lambda_p1_home": 0.9576135277748108,
-            "lambda_p1_away": 0.7479776740074158,
-            "lambda_p1_total": 1.7055912017822266,
-            "line_used": 1.5,
-            "home_team": "CAR",
-            "away_team": "BOS"
-          }
-        },
-        "p1_winner": {
-          "probabilities": {
-            "home_lead": 0.38987528343450983,
-            "tied": 0.33702760643640106,
-            "away_lead": 0.2730971101290891
-          },
-          "expected_value": null,
-          "confidence": "low",
-          "metadata": {
-            "model": "poisson_p1_independent",
-            "mode": "dedicated",
-            "lambda_p1_home": 0.9576135277748108,
-            "lambda_p1_away": 0.7479776740074158,
-            "home_team": "CAR",
-            "away_team": "BOS"
-          }
-        },
-        "total": {
-          "probabilities": {
-            "over_5.5": 0.5533670952098009,
-            "under_5.5": 0.4466329047901991
-          },
-          "expected_value": 5.994068145751953,
-          "confidence": "medium",
-          "metadata": {
-            "model": "poisson_independent",
-            "lambda_home": 3.5779168605804443,
-            "lambda_away": 2.416151285171509,
-            "lambda_total": 5.994068145751953,
-            "line_used": 5.5,
-            "home_team": "CAR",
-            "away_team": "BOS"
-          }
-        }
-      },
-      "value_bets": [
-        {
-          "market": "moneyline",
-          "selection": "away",
-          "predicted_proba": 0.3472,
-          "bookmaker_odds": 4.25,
-          "edge": 0.1119,
-          "kelly_stake": 0.0178,
-          "confidence": "high",
-          "model_proba": 0.3472,
-          "market_proba": 0.2323,
-          "books": [
-            {
-              "name": "bovada",
-              "odds": 4.25,
-              "best": true
-            },
-            {
-              "name": "betrivers",
-              "odds": 4.2,
-              "best": false
-            },
-            {
-              "name": "fanduel",
-              "odds": 4.2,
-              "best": false
-            },
-            {
-              "name": "lowvig",
-              "odds": 4.14,
-              "best": false
-            },
-            {
-              "name": "betonlineag",
-              "odds": 4.14,
-              "best": false
-            },
-            {
-              "name": "draftkings",
-              "odds": 4.1,
-              "best": false
-            },
-            {
-              "name": "mybookieag",
-              "odds": 4.1,
-              "best": false
-            },
-            {
-              "name": "betmgm",
-              "odds": 4.1,
-              "best": false
-            },
-            {
-              "name": "betus",
-              "odds": 4.0,
-              "best": false
-            }
-          ]
-        }
-      ],
-      "withheld_bets": [
-        {
-          "market": "total",
-          "selection": "under_6.5",
-          "predicted_proba": 0.6073,
-          "bookmaker_odds": 1.87,
-          "edge": 0.0725,
-          "kelly_stake": 0.0155,
-          "confidence": "medium",
-          "model_proba": 0.6073,
-          "market_proba": 0.52,
-          "books": [
-            {
-              "name": "bovada",
-              "odds": 1.87,
-              "best": true
-            },
-            {
-              "name": "lowvig",
-              "odds": 1.85,
-              "best": false
-            },
-            {
-              "name": "betonlineag",
-              "odds": 1.85,
-              "best": false
-            },
-            {
-              "name": "betmgm",
-              "odds": 1.85,
-              "best": false
-            },
-            {
-              "name": "betus",
-              "odds": 1.85,
-              "best": false
-            },
-            {
-              "name": "betrivers",
-              "odds": 1.83,
-              "best": false
-            },
-            {
-              "name": "fanduel",
-              "odds": 1.83,
-              "best": false
-            },
-            {
-              "name": "draftkings",
-              "odds": 1.82,
-              "best": false
-            },
-            {
-              "name": "mybookieag",
-              "odds": 1.81,
-              "best": false
-            }
-          ],
-          "withheld_reason": "216 paris sur 224 du même côté (« under »), et le modèle annonce 0.74 de moins que ce qui arrive (3.6 écarts-types) : le décalage de niveau explique le sens des paris."
-        }
-      ],
-      "form": {
-        "home": {
-          "results": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "W"
-          ],
-          "wins": 4,
-          "draws": 0,
-          "losses": 1,
-          "goals_for": 25,
-          "goals_against": 11
-        },
-        "away": {
-          "results": [
-            "L",
-            "L",
-            "W",
-            "D",
-            "W"
-          ],
-          "wins": 2,
-          "draws": 1,
-          "losses": 2,
-          "goals_for": 15,
-          "goals_against": 14
-        }
-      },
-      "h2h": [
-        {
-          "date": "2026-10-27",
-          "home": "CAR",
-          "away": "BOS",
-          "home_score": 2,
-          "away_score": 1,
-          "winner": "home"
-        },
-        {
-          "date": "2026-04-07",
-          "home": "CAR",
-          "away": "BOS",
-          "home_score": 6,
-          "away_score": 5,
-          "winner": "home"
-        },
-        {
-          "date": "2025-11-17",
-          "home": "BOS",
-          "away": "CAR",
-          "home_score": 1,
-          "away_score": 3,
-          "winner": "home"
-        },
-        {
-          "date": "2025-11-01",
-          "home": "BOS",
-          "away": "CAR",
-          "home_score": 2,
-          "away_score": 1,
-          "winner": "away"
-        },
-        {
-          "date": "2025-04-05",
-          "home": "BOS",
-          "away": "CAR",
-          "home_score": 5,
-          "away_score": 1,
-          "winner": "away"
-        }
-      ],
-      "factors": [
-        {
-          "feature": "diff_elo",
-          "label": "Écart Elo",
-          "value": 158.2019,
-          "contribution": 0.4942,
-          "direction": "home"
-        },
-        {
-          "feature": "diff_xGF_season",
-          "label": "Buts attendus — saison",
-          "value": 0.0743,
-          "contribution": 0.1245,
-          "direction": "home"
-        },
-        {
-          "feature": "diff_xGF_20",
-          "label": "Buts attendus — 20 derniers matchs",
-          "value": 0.0563,
-          "contribution": 0.0797,
-          "direction": "home"
-        }
-      ]
-    },
     {
       "home": "NYR",
       "away": "CBJ",
@@ -544,45 +172,45 @@
           "market": "total",
           "selection": "under_6.0",
           "predicted_proba": 0.5852,
-          "bookmaker_odds": 1.95,
-          "edge": 0.0723,
-          "kelly_stake": 0.0153,
+          "bookmaker_odds": 1.97,
+          "edge": 0.0775,
+          "kelly_stake": 0.0161,
           "confidence": "medium",
           "model_proba": 0.5852,
-          "market_proba": 0.5002,
+          "market_proba": 0.4937,
           "books": [
             {
               "name": "bovada",
-              "odds": 1.95,
+              "odds": 1.97,
               "best": true
             },
             {
+              "name": "betmgm",
+              "odds": 1.95,
+              "best": false
+            },
+            {
               "name": "lowvig",
-              "odds": 1.91,
+              "odds": 1.94,
               "best": false
             },
             {
               "name": "betonlineag",
-              "odds": 1.91,
+              "odds": 1.94,
               "best": false
             },
             {
-              "name": "betmgm",
-              "odds": 1.91,
+              "name": "mybookieag",
+              "odds": 1.92,
               "best": false
             },
             {
               "name": "betus",
               "odds": 1.91,
               "best": false
-            },
-            {
-              "name": "mybookieag",
-              "odds": 1.89,
-              "best": false
             }
           ],
-          "withheld_reason": "216 paris sur 224 du même côté (« under »), et le modèle annonce 0.74 de moins que ce qui arrive (3.6 écarts-types) : le décalage de niveau explique le sens des paris."
+          "withheld_reason": "212 paris sur 220 du même côté (« under »), et le modèle annonce 0.67 de moins que ce qui arrive (3.2 écarts-types) : le décalage de niveau explique le sens des paris."
         }
       ],
       "form": {
@@ -841,56 +469,56 @@
           "market": "moneyline",
           "selection": "away",
           "predicted_proba": 0.5436,
-          "bookmaker_odds": 2.12,
-          "edge": 0.0719,
-          "kelly_stake": 0.0145,
+          "bookmaker_odds": 2.17,
+          "edge": 0.0828,
+          "kelly_stake": 0.0166,
           "confidence": "low",
           "model_proba": 0.5436,
-          "market_proba": 0.4609,
+          "market_proba": 0.4494,
           "books": [
             {
-              "name": "betrivers",
-              "odds": 2.12,
+              "name": "bovada",
+              "odds": 2.17,
               "best": true
             },
             {
-              "name": "draftkings",
-              "odds": 2.1,
+              "name": "betmgm",
+              "odds": 2.15,
               "best": false
             },
             {
               "name": "betonlineag",
-              "odds": 2.1,
+              "odds": 2.15,
               "best": false
             },
             {
               "name": "lowvig",
-              "odds": 2.1,
-              "best": false
-            },
-            {
-              "name": "fanduel",
-              "odds": 2.08,
-              "best": false
-            },
-            {
-              "name": "bovada",
-              "odds": 2.07,
-              "best": false
-            },
-            {
-              "name": "mybookieag",
-              "odds": 2.06,
-              "best": false
-            },
-            {
-              "name": "betmgm",
-              "odds": 2.05,
+              "odds": 2.15,
               "best": false
             },
             {
               "name": "betus",
-              "odds": 2.05,
+              "odds": 2.15,
+              "best": false
+            },
+            {
+              "name": "draftkings",
+              "odds": 2.14,
+              "best": false
+            },
+            {
+              "name": "betrivers",
+              "odds": 2.14,
+              "best": false
+            },
+            {
+              "name": "fanduel",
+              "odds": 2.12,
+              "best": false
+            },
+            {
+              "name": "mybookieag",
+              "odds": 2.1,
               "best": false
             }
           ]
@@ -901,45 +529,45 @@
           "market": "total",
           "selection": "under_7.0",
           "predicted_proba": 0.7418,
-          "bookmaker_odds": 1.82,
-          "edge": 0.1924,
-          "kelly_stake": 0.0485,
+          "bookmaker_odds": 1.78,
+          "edge": 0.18,
+          "kelly_stake": 0.0457,
           "confidence": "high",
           "model_proba": 0.7418,
-          "market_proba": 0.532,
+          "market_proba": 0.5422,
           "books": [
             {
               "name": "betonlineag",
-              "odds": 1.82,
+              "odds": 1.78,
               "best": true
             },
             {
               "name": "lowvig",
-              "odds": 1.82,
-              "best": true
-            },
-            {
-              "name": "betus",
-              "odds": 1.82,
-              "best": true
-            },
-            {
-              "name": "bovada",
-              "odds": 1.8,
-              "best": false
-            },
-            {
-              "name": "mybookieag",
               "odds": 1.78,
-              "best": false
+              "best": true
             },
             {
               "name": "betmgm",
               "odds": 1.77,
               "best": false
+            },
+            {
+              "name": "bovada",
+              "odds": 1.77,
+              "best": false
+            },
+            {
+              "name": "mybookieag",
+              "odds": 1.77,
+              "best": false
+            },
+            {
+              "name": "betus",
+              "odds": 1.77,
+              "best": false
             }
           ],
-          "withheld_reason": "216 paris sur 224 du même côté (« under »), et le modèle annonce 0.74 de moins que ce qui arrive (3.6 écarts-types) : le décalage de niveau explique le sens des paris."
+          "withheld_reason": "212 paris sur 220 du même côté (« under »), et le modèle annonce 0.67 de moins que ce qui arrive (3.2 écarts-types) : le décalage de niveau explique le sens des paris."
         }
       ],
       "form": {
@@ -1201,13 +829,18 @@
           "predicted_proba": 0.5955,
           "bookmaker_odds": 2.0,
           "edge": 0.0955,
-          "kelly_stake": 0.02,
+          "kelly_stake": 0.0198,
           "confidence": "medium",
           "model_proba": 0.5955,
-          "market_proba": 0.4844,
+          "market_proba": 0.4835,
           "books": [
             {
               "name": "betmgm",
+              "odds": 2.0,
+              "best": true
+            },
+            {
+              "name": "bovada",
               "odds": 2.0,
               "best": true
             },
@@ -1222,13 +855,8 @@
               "best": false
             },
             {
-              "name": "bovada",
-              "odds": 1.97,
-              "best": false
-            },
-            {
               "name": "mybookieag",
-              "odds": 1.96,
+              "odds": 1.95,
               "best": false
             },
             {
@@ -1237,7 +865,7 @@
               "best": false
             }
           ],
-          "withheld_reason": "216 paris sur 224 du même côté (« under »), et le modèle annonce 0.74 de moins que ce qui arrive (3.6 écarts-types) : le décalage de niveau explique le sens des paris."
+          "withheld_reason": "212 paris sur 220 du même côté (« under »), et le modèle annonce 0.67 de moins que ce qui arrive (3.2 écarts-types) : le décalage de niveau explique le sens des paris."
         }
       ],
       "form": {
@@ -1332,6 +960,1515 @@
           "label": "Buts attendus — saison",
           "value": -0.0254,
           "contribution": -0.0648,
+          "direction": "away"
+        }
+      ]
+    },
+    {
+      "home": "OTT",
+      "away": "BUF",
+      "commence_time": "2026-12-14T19:10:00Z",
+      "predictions": {
+        "btts": {
+          "probabilities": {
+            "yes": 0.8859799727142591,
+            "no": 0.1140200272857409
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.034177541732788,
+            "lambda_away": 2.6702184677124023,
+            "p_home_scores": 0.951885781456266,
+            "p_away_scores": 0.9307629024133764,
+            "home_team": "OTT",
+            "away_team": "BUF"
+          }
+        },
+        "exact_score": {
+          "probabilities": {
+            "3-2": 0.1261347067467944,
+            "2-2": 0.12471390188468684,
+            "3-3": 0.1122690744582595,
+            "2-3": 0.1110044546643211,
+            "4-2": 0.09567877361104368,
+            "3-1": 0.09447519614741862,
+            "2-1": 0.09341100991749957,
+            "4-3": 0.08516107608809428,
+            "1-2": 0.08220606748902637,
+            "3-4": 0.07494573899285581
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.034177541732788,
+            "lambda_away": 2.6702184677124023,
+            "top_score": "3-2",
+            "top_proba": 0.1261347067467944,
+            "top_n": 10,
+            "home_team": "OTT",
+            "away_team": "BUF"
+          }
+        },
+        "goal_intervals": {
+          "probabilities": {
+            "0-2": 0.07653457205555068,
+            "3-4": 0.2500337080202942,
+            "5-6": 0.32709743493631643,
+            "7-8": 0.22254576726303366,
+            "9+": 0.12378851772480509
+          },
+          "expected_value": 5.70439600944519,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.034177541732788,
+            "lambda_away": 2.6702184677124023,
+            "lambda_total": 5.70439600944519,
+            "modal_bucket": "5-6",
+            "modal_proba": 0.32709743493631643,
+            "home_team": "OTT",
+            "away_team": "BUF"
+          }
+        },
+        "moneyline": {
+          "probabilities": {
+            "home": 0.522347629070282,
+            "away": 0.477652370929718
+          },
+          "expected_value": null,
+          "confidence": "low",
+          "metadata": {
+            "home_team": "OTT",
+            "away_team": "BUF",
+            "temperature": 1.0027519068934918,
+            "best_model": "XGB",
+            "engine": "NHLMoneylineEngine"
+          }
+        },
+        "p1_btts": {
+          "probabilities": {
+            "yes": 0.31308965546633855,
+            "no": 0.6869103445336615
+          },
+          "expected_value": null,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.878865659236908,
+            "lambda_p1_away": 0.7666391134262085,
+            "p_p1_home_scores": 0.5847463161963398,
+            "p_p1_away_scores": 0.5354281793563497,
+            "home_team": "OTT",
+            "away_team": "BUF"
+          }
+        },
+        "p1_total": {
+          "probabilities": {
+            "over_1.5": 0.48964202372937277,
+            "under_1.5": 0.5103579762706272
+          },
+          "expected_value": 1.6455047726631165,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.878865659236908,
+            "lambda_p1_away": 0.7666391134262085,
+            "lambda_p1_total": 1.6455047726631165,
+            "line_used": 1.5,
+            "home_team": "OTT",
+            "away_team": "BUF"
+          }
+        },
+        "p1_winner": {
+          "probabilities": {
+            "home_lead": 0.35849905215228595,
+            "tied": 0.34650075269618,
+            "away_lead": 0.29500019515153414
+          },
+          "expected_value": null,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.878865659236908,
+            "lambda_p1_away": 0.7666391134262085,
+            "home_team": "OTT",
+            "away_team": "BUF"
+          }
+        },
+        "total": {
+          "probabilities": {
+            "over_5.5": 0.5057524472787202,
+            "under_5.5": 0.49424755272127985
+          },
+          "expected_value": 5.70439600944519,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.034177541732788,
+            "lambda_away": 2.6702184677124023,
+            "lambda_total": 5.70439600944519,
+            "line_used": 5.5,
+            "home_team": "OTT",
+            "away_team": "BUF"
+          }
+        }
+      },
+      "value_bets": [
+        {
+          "market": "moneyline",
+          "selection": "away",
+          "predicted_proba": 0.4777,
+          "bookmaker_odds": 2.53,
+          "edge": 0.0824,
+          "kelly_stake": 0.0155,
+          "confidence": "low",
+          "model_proba": 0.4777,
+          "market_proba": 0.3877,
+          "books": [
+            {
+              "name": "bovada",
+              "odds": 2.53,
+              "best": true
+            },
+            {
+              "name": "betonlineag",
+              "odds": 2.52,
+              "best": false
+            },
+            {
+              "name": "lowvig",
+              "odds": 2.52,
+              "best": false
+            },
+            {
+              "name": "fanduel",
+              "odds": 2.52,
+              "best": false
+            },
+            {
+              "name": "betus",
+              "odds": 2.5,
+              "best": false
+            },
+            {
+              "name": "betrivers",
+              "odds": 2.48,
+              "best": false
+            },
+            {
+              "name": "draftkings",
+              "odds": 2.45,
+              "best": false
+            },
+            {
+              "name": "betmgm",
+              "odds": 2.35,
+              "best": false
+            }
+          ]
+        }
+      ],
+      "withheld_bets": [
+        {
+          "market": "total",
+          "selection": "under_6.0",
+          "predicted_proba": 0.588,
+          "bookmaker_odds": 1.91,
+          "edge": 0.0644,
+          "kelly_stake": 0.0125,
+          "confidence": "medium",
+          "model_proba": 0.588,
+          "market_proba": 0.5068,
+          "books": [
+            {
+              "name": "betmgm",
+              "odds": 1.91,
+              "best": true
+            },
+            {
+              "name": "bovada",
+              "odds": 1.91,
+              "best": true
+            },
+            {
+              "name": "betonlineag",
+              "odds": 1.88,
+              "best": false
+            },
+            {
+              "name": "lowvig",
+              "odds": 1.88,
+              "best": false
+            },
+            {
+              "name": "betus",
+              "odds": 1.87,
+              "best": false
+            }
+          ],
+          "withheld_reason": "212 paris sur 220 du même côté (« under »), et le modèle annonce 0.67 de moins que ce qui arrive (3.2 écarts-types) : le décalage de niveau explique le sens des paris."
+        }
+      ],
+      "form": {
+        "home": {
+          "results": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "wins": 3,
+          "draws": 0,
+          "losses": 2,
+          "goals_for": 19,
+          "goals_against": 16
+        },
+        "away": {
+          "results": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
+          ],
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals_for": 18,
+          "goals_against": 12
+        }
+      },
+      "h2h": [
+        {
+          "date": "2026-11-04",
+          "home": "BUF",
+          "away": "OTT",
+          "home_score": 1,
+          "away_score": 2,
+          "winner": "home"
+        },
+        {
+          "date": "2026-04-02",
+          "home": "OTT",
+          "away": "BUF",
+          "home_score": 4,
+          "away_score": 1,
+          "winner": "home"
+        },
+        {
+          "date": "2025-12-23",
+          "home": "OTT",
+          "away": "BUF",
+          "home_score": 2,
+          "away_score": 3,
+          "winner": "away"
+        },
+        {
+          "date": "2025-10-15",
+          "home": "BUF",
+          "away": "OTT",
+          "home_score": 8,
+          "away_score": 4,
+          "winner": "away"
+        },
+        {
+          "date": "2025-04-01",
+          "home": "OTT",
+          "away": "BUF",
+          "home_score": 2,
+          "away_score": 5,
+          "winner": "away"
+        }
+      ],
+      "factors": [
+        {
+          "feature": "diff_xGF_season",
+          "label": "Buts attendus — saison",
+          "value": 0.0339,
+          "contribution": 0.1067,
+          "direction": "home"
+        },
+        {
+          "feature": "diff_elo",
+          "label": "Écart Elo",
+          "value": -46.6432,
+          "contribution": -0.0643,
+          "direction": "away"
+        },
+        {
+          "feature": "diff_xGF_20",
+          "label": "Buts attendus — 20 derniers matchs",
+          "value": 0.0092,
+          "contribution": 0.0467,
+          "direction": "home"
+        }
+      ]
+    },
+    {
+      "home": "PHI",
+      "away": "FLA",
+      "commence_time": "2026-12-15T00:10:00Z",
+      "predictions": {
+        "btts": {
+          "probabilities": {
+            "yes": 0.8916330281631973,
+            "no": 0.10836697183680266
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 2.7508838176727295,
+            "lambda_away": 3.04636287689209,
+            "p_home_scores": 0.9361286144060581,
+            "p_away_scores": 0.9524685117428103,
+            "home_team": "PHI",
+            "away_team": "FLA"
+          }
+        },
+        "exact_score": {
+          "probabilities": {
+            "2-3": 0.1252372659875861,
+            "2-2": 0.12333126851455756,
+            "3-3": 0.11483772279160866,
+            "3-2": 0.11308999692324886,
+            "2-4": 0.09537953947701071,
+            "1-3": 0.09105238482484358,
+            "1-2": 0.08966665020327672,
+            "3-4": 0.08745934389479534,
+            "2-1": 0.08096951906161655,
+            "4-3": 0.07897630832145577
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 2.7508838176727295,
+            "lambda_away": 3.04636287689209,
+            "top_score": "2-3",
+            "top_proba": 0.1252372659875861,
+            "top_n": 10,
+            "home_team": "PHI",
+            "away_team": "FLA"
+          }
+        },
+        "goal_intervals": {
+          "probabilities": {
+            "0-2": 0.07165117748005169,
+            "3-4": 0.24146038968333716,
+            "5-6": 0.3257202977510003,
+            "7-8": 0.22861889839952876,
+            "9+": 0.13254923668608212
+          },
+          "expected_value": 5.797246694564819,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 2.7508838176727295,
+            "lambda_away": 3.04636287689209,
+            "lambda_total": 5.797246694564819,
+            "modal_bucket": "5-6",
+            "modal_proba": 0.3257202977510003,
+            "home_team": "PHI",
+            "away_team": "FLA"
+          }
+        },
+        "moneyline": {
+          "probabilities": {
+            "home": 0.39469966292381287,
+            "away": 0.6053003370761871
+          },
+          "expected_value": null,
+          "confidence": "medium",
+          "metadata": {
+            "home_team": "PHI",
+            "away_team": "FLA",
+            "temperature": 1.0027519068934918,
+            "best_model": "XGB",
+            "engine": "NHLMoneylineEngine"
+          }
+        },
+        "p1_btts": {
+          "probabilities": {
+            "yes": 0.3152341991080952,
+            "no": 0.6847658008919049
+          },
+          "expected_value": null,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.8234702944755554,
+            "lambda_p1_away": 0.8251267075538635,
+            "p_p1_home_scores": 0.5610941240498076,
+            "p_p1_away_scores": 0.5618205317012235,
+            "home_team": "PHI",
+            "away_team": "FLA"
+          }
+        },
+        "p1_total": {
+          "probabilities": {
+            "over_1.5": 0.4906230340328132,
+            "under_1.5": 0.5093769659671867
+          },
+          "expected_value": 1.648597002029419,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.8234702944755554,
+            "lambda_p1_away": 0.8251267075538635,
+            "lambda_p1_total": 1.648597002029419,
+            "line_used": 1.5,
+            "home_team": "PHI",
+            "away_team": "FLA"
+          }
+        },
+        "p1_winner": {
+          "probabilities": {
+            "home_lead": 0.3260610018971501,
+            "tied": 0.3469408284145583,
+            "away_lead": 0.3269981696882916
+          },
+          "expected_value": null,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.8234702944755554,
+            "lambda_p1_away": 0.8251267075538635,
+            "home_team": "PHI",
+            "away_team": "FLA"
+          }
+        },
+        "total": {
+          "probabilities": {
+            "over_5.5": 0.5212292890461886,
+            "under_5.5": 0.4787707109538114
+          },
+          "expected_value": 5.797246694564819,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 2.7508838176727295,
+            "lambda_away": 3.04636287689209,
+            "lambda_total": 5.797246694564819,
+            "line_used": 5.5,
+            "home_team": "PHI",
+            "away_team": "FLA"
+          }
+        }
+      },
+      "value_bets": [],
+      "withheld_bets": [],
+      "form": {
+        "home": {
+          "results": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "L"
+          ],
+          "wins": 1,
+          "draws": 0,
+          "losses": 4,
+          "goals_for": 15,
+          "goals_against": 19
+        },
+        "away": {
+          "results": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "L"
+          ],
+          "wins": 3,
+          "draws": 0,
+          "losses": 2,
+          "goals_for": 21,
+          "goals_against": 15
+        }
+      },
+      "h2h": [
+        {
+          "date": "2025-11-26",
+          "home": "FLA",
+          "away": "PHI",
+          "home_score": 2,
+          "away_score": 4,
+          "winner": "home"
+        },
+        {
+          "date": "2025-10-13",
+          "home": "PHI",
+          "away": "FLA",
+          "home_score": 5,
+          "away_score": 2,
+          "winner": "home"
+        },
+        {
+          "date": "2025-10-09",
+          "home": "FLA",
+          "away": "PHI",
+          "home_score": 2,
+          "away_score": 1,
+          "winner": "away"
+        },
+        {
+          "date": "2025-01-13",
+          "home": "PHI",
+          "away": "FLA",
+          "home_score": 4,
+          "away_score": 3,
+          "winner": "home"
+        },
+        {
+          "date": "2024-12-05",
+          "home": "PHI",
+          "away": "FLA",
+          "home_score": 5,
+          "away_score": 7,
+          "winner": "away"
+        }
+      ],
+      "factors": [
+        {
+          "feature": "diff_xGF_20",
+          "label": "Buts attendus — 20 derniers matchs",
+          "value": -0.1176,
+          "contribution": -0.1846,
+          "direction": "away"
+        },
+        {
+          "feature": "diff_xGF_season",
+          "label": "Buts attendus — saison",
+          "value": -0.0347,
+          "contribution": -0.0944,
+          "direction": "away"
+        },
+        {
+          "feature": "diff_pp_5",
+          "label": "Supériorité numérique — 5 derniers matchs",
+          "value": -0.1329,
+          "contribution": -0.0727,
+          "direction": "away"
+        }
+      ]
+    },
+    {
+      "home": "MTL",
+      "away": "EDM",
+      "commence_time": "2026-12-15T00:40:00Z",
+      "predictions": {
+        "btts": {
+          "probabilities": {
+            "yes": 0.8926957499587673,
+            "no": 0.10730425004123267
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.0987327098846436,
+            "lambda_away": 2.731278419494629,
+            "p_home_scores": 0.9548936710072025,
+            "p_away_scores": 0.9348640346701323,
+            "home_team": "MTL",
+            "away_team": "EDM"
+          }
+        },
+        "exact_score": {
+          "probabilities": {
+            "3-2": 0.1261406550976709,
+            "2-2": 0.12212152538548576,
+            "3-3": 0.11484174969639456,
+            "2-3": 0.1111826289470476,
+            "4-2": 0.09771904349935744,
+            "3-1": 0.09236748198011306,
+            "2-1": 0.08942444279121281,
+            "4-3": 0.08896597156115064,
+            "1-2": 0.07882030289087567,
+            "3-4": 0.07841619815069156
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.0987327098846436,
+            "lambda_away": 2.731278419494629,
+            "top_score": "3-2",
+            "top_proba": 0.1261406550976709,
+            "top_n": 10,
+            "home_team": "MTL",
+            "away_team": "EDM"
+          }
+        },
+        "goal_intervals": {
+          "probabilities": {
+            "0-2": 0.06999751241245601,
+            "3-4": 0.238456550046601,
+            "5-6": 0.32513065049883033,
+            "7-8": 0.2306991689039899,
+            "9+": 0.13571611813812276
+          },
+          "expected_value": 5.8300111293792725,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.0987327098846436,
+            "lambda_away": 2.731278419494629,
+            "lambda_total": 5.8300111293792725,
+            "modal_bucket": "5-6",
+            "modal_proba": 0.32513065049883033,
+            "home_team": "MTL",
+            "away_team": "EDM"
+          }
+        },
+        "moneyline": {
+          "probabilities": {
+            "home": 0.5194686055183411,
+            "away": 0.48053139448165894
+          },
+          "expected_value": null,
+          "confidence": "low",
+          "metadata": {
+            "home_team": "MTL",
+            "away_team": "EDM",
+            "temperature": 1.0027519068934918,
+            "best_model": "XGB",
+            "engine": "NHLMoneylineEngine"
+          }
+        },
+        "p1_btts": {
+          "probabilities": {
+            "yes": 0.3171767298402392,
+            "no": 0.6828232701597607
+          },
+          "expected_value": null,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.8893833756446838,
+            "lambda_p1_away": 0.7730939388275146,
+            "p_p1_home_scores": 0.5890909488218934,
+            "p_p1_away_scores": 0.5384172519957269,
+            "home_team": "MTL",
+            "away_team": "EDM"
+          }
+        },
+        "p1_total": {
+          "probabilities": {
+            "over_1.5": 0.49501184420796507,
+            "under_1.5": 0.5049881557920349
+          },
+          "expected_value": 1.6624773144721985,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.8893833756446838,
+            "lambda_p1_away": 0.7730939388275146,
+            "lambda_p1_total": 1.6624773144721985,
+            "line_used": 1.5,
+            "home_team": "MTL",
+            "away_team": "EDM"
+          }
+        },
+        "p1_winner": {
+          "probabilities": {
+            "home_lead": 0.36062397844723476,
+            "tied": 0.3442857036748409,
+            "away_lead": 0.29509031787792445
+          },
+          "expected_value": null,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.8893833756446838,
+            "lambda_p1_away": 0.7730939388275146,
+            "home_team": "MTL",
+            "away_team": "EDM"
+          }
+        },
+        "total": {
+          "probabilities": {
+            "over_5.5": 0.5266446638516649,
+            "under_5.5": 0.47335533614833514
+          },
+          "expected_value": 5.8300111293792725,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.0987327098846436,
+            "lambda_away": 2.731278419494629,
+            "lambda_total": 5.8300111293792725,
+            "line_used": 5.5,
+            "home_team": "MTL",
+            "away_team": "EDM"
+          }
+        }
+      },
+      "value_bets": [],
+      "withheld_bets": [
+        {
+          "market": "total",
+          "selection": "under_6.0",
+          "predicted_proba": 0.5637,
+          "bookmaker_odds": 2.0,
+          "edge": 0.0637,
+          "kelly_stake": 0.0119,
+          "confidence": "medium",
+          "model_proba": 0.5637,
+          "market_proba": 0.4841,
+          "books": [
+            {
+              "name": "betmgm",
+              "odds": 2.0,
+              "best": true
+            },
+            {
+              "name": "lowvig",
+              "odds": 1.99,
+              "best": false
+            },
+            {
+              "name": "betonlineag",
+              "odds": 1.99,
+              "best": false
+            },
+            {
+              "name": "bovada",
+              "odds": 1.97,
+              "best": false
+            },
+            {
+              "name": "betus",
+              "odds": 1.95,
+              "best": false
+            }
+          ],
+          "withheld_reason": "212 paris sur 220 du même côté (« under »), et le modèle annonce 0.67 de moins que ce qui arrive (3.2 écarts-types) : le décalage de niveau explique le sens des paris."
+        }
+      ],
+      "form": {
+        "home": {
+          "results": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals_for": 23,
+          "goals_against": 17
+        },
+        "away": {
+          "results": [
+            "W",
+            "W",
+            "D",
+            "L",
+            "W"
+          ],
+          "wins": 3,
+          "draws": 1,
+          "losses": 1,
+          "goals_for": 19,
+          "goals_against": 11
+        }
+      },
+      "h2h": [
+        {
+          "date": "2025-12-14",
+          "home": "MTL",
+          "away": "EDM",
+          "home_score": 4,
+          "away_score": 1,
+          "winner": "home"
+        },
+        {
+          "date": "2025-10-23",
+          "home": "EDM",
+          "away": "MTL",
+          "home_score": 6,
+          "away_score": 5,
+          "winner": "away"
+        },
+        {
+          "date": "2025-03-06",
+          "home": "EDM",
+          "away": "MTL",
+          "home_score": 3,
+          "away_score": 2,
+          "winner": "away"
+        },
+        {
+          "date": "2024-11-18",
+          "home": "MTL",
+          "away": "EDM",
+          "home_score": 3,
+          "away_score": 0,
+          "winner": "home"
+        },
+        {
+          "date": "2024-03-19",
+          "home": "EDM",
+          "away": "MTL",
+          "home_score": 3,
+          "away_score": 2,
+          "winner": "away"
+        }
+      ],
+      "factors": [
+        {
+          "feature": "diff_xGF_season",
+          "label": "Buts attendus — saison",
+          "value": -0.0335,
+          "contribution": -0.0827,
+          "direction": "away"
+        },
+        {
+          "feature": "diff_elo",
+          "label": "Écart Elo",
+          "value": 44.5862,
+          "contribution": 0.0599,
+          "direction": "home"
+        },
+        {
+          "feature": "diff_xGF_20",
+          "label": "Buts attendus — 20 derniers matchs",
+          "value": 0.0059,
+          "contribution": 0.0536,
+          "direction": "home"
+        }
+      ]
+    },
+    {
+      "home": "COL",
+      "away": "ARI",
+      "commence_time": "2026-12-15T02:10:00Z",
+      "predictions": {
+        "btts": {
+          "probabilities": {
+            "yes": 0.8741240764393677,
+            "no": 0.12587592356063226
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 2.8719494342803955,
+            "lambda_away": 2.611239194869995,
+            "p_home_scores": 0.943411496584968,
+            "p_away_scores": 0.9265565234296889,
+            "home_team": "COL",
+            "away_team": "ARI"
+          }
+        },
+        "exact_score": {
+          "probabilities": {
+            "2-2": 0.1290607558383657,
+            "3-2": 0.12355198823926489,
+            "2-3": 0.11233616805489569,
+            "3-3": 0.10754126476482838,
+            "2-1": 0.09885019809132513,
+            "3-1": 0.09463092349562874,
+            "1-2": 0.08987676057096287,
+            "4-2": 0.08870876568199372,
+            "1-3": 0.07822990663694813,
+            "4-3": 0.07721326862578677
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 2.8719494342803955,
+            "lambda_away": 2.611239194869995,
+            "top_score": "2-2",
+            "top_proba": 0.1290607558383657,
+            "top_n": 10,
+            "home_team": "COL",
+            "away_team": "ARI"
+          }
+        },
+        "goal_intervals": {
+          "probabilities": {
+            "0-2": 0.08942115894337635,
+            "3-4": 0.270722369131999,
+            "5-6": 0.32853176723832966,
+            "7-8": 0.2071027316684877,
+            "9+": 0.10422197301780738
+          },
+          "expected_value": 5.483188629150391,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 2.8719494342803955,
+            "lambda_away": 2.611239194869995,
+            "lambda_total": 5.483188629150391,
+            "modal_bucket": "5-6",
+            "modal_proba": 0.32853176723832966,
+            "home_team": "COL",
+            "away_team": "ARI"
+          }
+        },
+        "moneyline": {
+          "probabilities": {
+            "home": 0.5225318074226379,
+            "away": 0.47746819257736206
+          },
+          "expected_value": null,
+          "confidence": "low",
+          "metadata": {
+            "home_team": "COL",
+            "away_team": "ARI",
+            "temperature": 1.0027519068934918,
+            "best_model": "XGB",
+            "engine": "NHLMoneylineEngine"
+          }
+        },
+        "p1_btts": {
+          "probabilities": {
+            "yes": 0.3061139674082001,
+            "no": 0.6938860325917999
+          },
+          "expected_value": null,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.8459023237228394,
+            "lambda_p1_away": 0.7684336304664612,
+            "p_p1_home_scores": 0.5708300667662345,
+            "p_p1_away_scores": 0.536261113823844,
+            "home_team": "COL",
+            "away_team": "ARI"
+          }
+        },
+        "p1_total": {
+          "probabilities": {
+            "over_1.5": 0.47968757271843193,
+            "under_1.5": 0.520312427281568
+          },
+          "expected_value": 1.6143359541893005,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.8459023237228394,
+            "lambda_p1_away": 0.7684336304664612,
+            "lambda_p1_total": 1.6143359541893005,
+            "line_used": 1.5,
+            "home_team": "COL",
+            "away_team": "ARI"
+          }
+        },
+        "p1_winner": {
+          "probabilities": {
+            "home_lead": 0.34658786755052695,
+            "tied": 0.35099644340717406,
+            "away_lead": 0.302415689042299
+          },
+          "expected_value": null,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.8459023237228394,
+            "lambda_p1_away": 0.7684336304664612,
+            "home_team": "COL",
+            "away_team": "ARI"
+          }
+        },
+        "total": {
+          "probabilities": {
+            "over_5.5": 0.46819765248957196,
+            "under_5.5": 0.5318023475104281
+          },
+          "expected_value": 5.483188629150391,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 2.8719494342803955,
+            "lambda_away": 2.611239194869995,
+            "lambda_total": 5.483188629150391,
+            "line_used": 5.5,
+            "home_team": "COL",
+            "away_team": "ARI"
+          }
+        }
+      },
+      "value_bets": [],
+      "withheld_bets": [
+        {
+          "market": "total",
+          "selection": "under_6.5",
+          "predicted_proba": 0.6887,
+          "bookmaker_odds": 1.96,
+          "edge": 0.1785,
+          "kelly_stake": 0.0414,
+          "confidence": "high",
+          "model_proba": 0.6887,
+          "market_proba": 0.4941,
+          "books": [
+            {
+              "name": "betonlineag",
+              "odds": 1.96,
+              "best": true
+            },
+            {
+              "name": "lowvig",
+              "odds": 1.96,
+              "best": true
+            },
+            {
+              "name": "draftkings",
+              "odds": 1.95,
+              "best": false
+            },
+            {
+              "name": "betmgm",
+              "odds": 1.95,
+              "best": false
+            },
+            {
+              "name": "betrivers",
+              "odds": 1.93,
+              "best": false
+            },
+            {
+              "name": "bovada",
+              "odds": 1.93,
+              "best": false
+            },
+            {
+              "name": "betus",
+              "odds": 1.91,
+              "best": false
+            },
+            {
+              "name": "fanduel",
+              "odds": 1.89,
+              "best": false
+            }
+          ],
+          "withheld_reason": "212 paris sur 220 du même côté (« under »), et le modèle annonce 0.67 de moins que ce qui arrive (3.2 écarts-types) : le décalage de niveau explique le sens des paris."
+        }
+      ],
+      "form": {
+        "home": {
+          "results": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "wins": 3,
+          "draws": 0,
+          "losses": 2,
+          "goals_for": 18,
+          "goals_against": 14
+        },
+        "away": {
+          "results": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ],
+          "wins": 2,
+          "draws": 0,
+          "losses": 3,
+          "goals_for": 16,
+          "goals_against": 20
+        }
+      },
+      "h2h": [
+        {
+          "date": "2026-02-25",
+          "home": "ARI",
+          "away": "COL",
+          "home_score": 2,
+          "away_score": 4,
+          "winner": "home"
+        },
+        {
+          "date": "2025-12-23",
+          "home": "COL",
+          "away": "ARI",
+          "home_score": 1,
+          "away_score": 0,
+          "winner": "home"
+        },
+        {
+          "date": "2025-10-21",
+          "home": "ARI",
+          "away": "COL",
+          "home_score": 4,
+          "away_score": 3,
+          "winner": "away"
+        },
+        {
+          "date": "2025-10-09",
+          "home": "COL",
+          "away": "ARI",
+          "home_score": 2,
+          "away_score": 1,
+          "winner": "home"
+        },
+        {
+          "date": "2024-12-27",
+          "home": "ARI",
+          "away": "COL",
+          "home_score": 1,
+          "away_score": 4,
+          "winner": "home"
+        }
+      ],
+      "factors": [
+        {
+          "feature": "diff_xGF_season",
+          "label": "Buts attendus — saison",
+          "value": 0.0212,
+          "contribution": 0.145,
+          "direction": "home"
+        },
+        {
+          "feature": "diff_xGF_20",
+          "label": "Buts attendus — 20 derniers matchs",
+          "value": -0.0416,
+          "contribution": -0.0536,
+          "direction": "away"
+        },
+        {
+          "feature": "diff_HDcf",
+          "label": "Occasions de haute qualité",
+          "value": -0.2214,
+          "contribution": 0.0495,
+          "direction": "home"
+        }
+      ]
+    },
+    {
+      "home": "SJS",
+      "away": "VAN",
+      "commence_time": "2026-12-15T03:10:00Z",
+      "predictions": {
+        "btts": {
+          "probabilities": {
+            "yes": 0.881828021210161,
+            "no": 0.11817197878983898
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.3397295475006104,
+            "lambda_away": 2.4561381340026855,
+            "p_home_scores": 0.9645534569684877,
+            "p_away_scores": 0.9142344727908333,
+            "home_team": "SJS",
+            "away_team": "VAN"
+          }
+        },
+        "exact_score": {
+          "probabilities": {
+            "3-2": 0.1289619375516586,
+            "2-2": 0.11584345593029041,
+            "4-2": 0.10767449833605065,
+            "3-3": 0.10558277755183386,
+            "3-1": 0.10501195821710053,
+            "2-3": 0.09484250989501526,
+            "2-1": 0.09432975639810963,
+            "4-3": 0.08815448047426089,
+            "4-1": 0.08767788492463749,
+            "5-2": 0.07192074072104275
+          },
+          "expected_value": null,
+          "confidence": "high",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.3397295475006104,
+            "lambda_away": 2.4561381340026855,
+            "top_score": "3-2",
+            "top_proba": 0.1289619375516586,
+            "top_n": 10,
+            "home_team": "SJS",
+            "away_team": "VAN"
+          }
+        },
+        "goal_intervals": {
+          "probabilities": {
+            "0-2": 0.07172156016751755,
+            "3-4": 0.24158707895591267,
+            "5-6": 0.325743946877724,
+            "7-8": 0.22853061026223287,
+            "9+": 0.13241680373661288
+          },
+          "expected_value": 5.795867681503296,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.3397295475006104,
+            "lambda_away": 2.4561381340026855,
+            "lambda_total": 5.795867681503296,
+            "modal_bucket": "5-6",
+            "modal_proba": 0.325743946877724,
+            "home_team": "SJS",
+            "away_team": "VAN"
+          }
+        },
+        "moneyline": {
+          "probabilities": {
+            "home": 0.6104985475540161,
+            "away": 0.3895014524459839
+          },
+          "expected_value": null,
+          "confidence": "medium",
+          "metadata": {
+            "home_team": "SJS",
+            "away_team": "VAN",
+            "temperature": 1.0027519068934918,
+            "best_model": "XGB",
+            "engine": "NHLMoneylineEngine"
+          }
+        },
+        "p1_btts": {
+          "probabilities": {
+            "yes": 0.32151418032543533,
+            "no": 0.6784858196745647
+          },
+          "expected_value": null,
+          "confidence": "medium",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.9559388160705566,
+            "lambda_p1_away": 0.7388164401054382,
+            "p_p1_home_scores": 0.6155489537435093,
+            "p_p1_away_scores": 0.5223210572776082,
+            "home_team": "SJS",
+            "away_team": "VAN"
+          }
+        },
+        "p1_total": {
+          "probabilities": {
+            "over_1.5": 0.5051239095011152,
+            "under_1.5": 0.4948760904988848
+          },
+          "expected_value": 1.6947552561759949,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.9559388160705566,
+            "lambda_p1_away": 0.7388164401054382,
+            "lambda_p1_total": 1.6947552561759949,
+            "line_used": 1.5,
+            "home_team": "SJS",
+            "away_team": "VAN"
+          }
+        },
+        "p1_winner": {
+          "probabilities": {
+            "home_lead": 0.3915519420614724,
+            "tied": 0.3381251154964641,
+            "away_lead": 0.2703229424420635
+          },
+          "expected_value": null,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_p1_independent",
+            "mode": "dedicated",
+            "lambda_p1_home": 0.9559388160705566,
+            "lambda_p1_away": 0.7388164401054382,
+            "home_team": "SJS",
+            "away_team": "VAN"
+          }
+        },
+        "total": {
+          "probabilities": {
+            "over_5.5": 0.5210008212708169,
+            "under_5.5": 0.4789991787291831
+          },
+          "expected_value": 5.795867681503296,
+          "confidence": "low",
+          "metadata": {
+            "model": "poisson_independent",
+            "lambda_home": 3.3397295475006104,
+            "lambda_away": 2.4561381340026855,
+            "lambda_total": 5.795867681503296,
+            "line_used": 5.5,
+            "home_team": "SJS",
+            "away_team": "VAN"
+          }
+        }
+      },
+      "value_bets": [],
+      "withheld_bets": [
+        {
+          "market": "total",
+          "selection": "under_6.5",
+          "predicted_proba": 0.6391,
+          "bookmaker_odds": 2.12,
+          "edge": 0.1674,
+          "kelly_stake": 0.0363,
+          "confidence": "medium",
+          "model_proba": 0.6391,
+          "market_proba": 0.4578,
+          "books": [
+            {
+              "name": "betonlineag",
+              "odds": 2.12,
+              "best": true
+            },
+            {
+              "name": "lowvig",
+              "odds": 2.12,
+              "best": true
+            },
+            {
+              "name": "draftkings",
+              "odds": 2.1,
+              "best": false
+            },
+            {
+              "name": "betus",
+              "odds": 2.1,
+              "best": false
+            },
+            {
+              "name": "betmgm",
+              "odds": 2.1,
+              "best": false
+            },
+            {
+              "name": "fanduel",
+              "odds": 2.08,
+              "best": false
+            },
+            {
+              "name": "bovada",
+              "odds": 2.07,
+              "best": false
+            },
+            {
+              "name": "betrivers",
+              "odds": 2.06,
+              "best": false
+            }
+          ],
+          "withheld_reason": "212 paris sur 220 du même côté (« under »), et le modèle annonce 0.67 de moins que ce qui arrive (3.2 écarts-types) : le décalage de niveau explique le sens des paris."
+        }
+      ],
+      "form": {
+        "home": {
+          "results": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals_for": 8,
+          "goals_against": 22
+        },
+        "away": {
+          "results": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "wins": 0,
+          "draws": 0,
+          "losses": 5,
+          "goals_for": 12,
+          "goals_against": 22
+        }
+      },
+      "h2h": [
+        {
+          "date": "2026-10-29",
+          "home": "SJS",
+          "away": "VAN",
+          "home_score": 3,
+          "away_score": 2,
+          "winner": "home"
+        },
+        {
+          "date": "2026-04-11",
+          "home": "SJS",
+          "away": "VAN",
+          "home_score": 3,
+          "away_score": 3,
+          "winner": null
+        },
+        {
+          "date": "2026-01-27",
+          "home": "VAN",
+          "away": "SJS",
+          "home_score": 2,
+          "away_score": 5,
+          "winner": "home"
+        },
+        {
+          "date": "2025-12-27",
+          "home": "VAN",
+          "away": "SJS",
+          "home_score": 3,
+          "away_score": 6,
+          "winner": "home"
+        },
+        {
+          "date": "2025-11-28",
+          "home": "SJS",
+          "away": "VAN",
+          "home_score": 3,
+          "away_score": 2,
+          "winner": "home"
+        }
+      ],
+      "factors": [
+        {
+          "feature": "diff_elo",
+          "label": "Écart Elo",
+          "value": 139.4093,
+          "contribution": 0.416,
+          "direction": "home"
+        },
+        {
+          "feature": "diff_xGF_season",
+          "label": "Buts attendus — saison",
+          "value": 0.0728,
+          "contribution": 0.1119,
+          "direction": "home"
+        },
+        {
+          "feature": "diff_b2b",
+          "label": "Matchs consécutifs (back-to-back)",
+          "value": 1.0,
+          "contribution": -0.0983,
           "direction": "away"
         }
       ]
