@@ -1,0 +1,154 @@
+{
+  "checked_at": "2026-12-21T11:40:12+00:00",
+  "run_number": "52",
+  "run_id": "50791555522",
+  "sport": "both",
+  "passed": true,
+  "blocked": {},
+  "verdicts": {
+    "nhl": {
+      "passed": true,
+      "judged": true,
+      "enabled": true,
+      "n_test": 1338,
+      "headline": "barrière franchie",
+      "checks": [
+        {
+          "market": "moneyline",
+          "verdict": "pass",
+          "auc": 0.6279780071863463,
+          "floor": 0.55,
+          "cause": "ok",
+          "reason": "AUC=0.6280",
+          "metrics": [
+            {
+              "label": "AUC",
+              "value": 0.627978,
+              "bound": 0.55,
+              "higher_is_better": true,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "market": "total",
+          "verdict": "pass",
+          "auc": null,
+          "floor": 0.0,
+          "cause": "ok",
+          "reason": "MAE=1.8953 · R²=-0.0589",
+          "metrics": [
+            {
+              "label": "MAE",
+              "value": 1.89531,
+              "bound": 2.25,
+              "higher_is_better": false,
+              "ok": true
+            },
+            {
+              "label": "R²",
+              "value": -0.058912,
+              "bound": -0.15,
+              "higher_is_better": true,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "market": "p1_total",
+          "verdict": "pass",
+          "auc": null,
+          "floor": 0.0,
+          "cause": "ok",
+          "reason": "MAE=0.7582",
+          "metrics": [
+            {
+              "label": "MAE",
+              "value": 0.758225,
+              "bound": 1.2,
+              "higher_is_better": false,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "market": "btts",
+          "verdict": "pass",
+          "auc": null,
+          "floor": 0.0,
+          "cause": "ok",
+          "reason": "MAE=1.8953",
+          "metrics": [
+            {
+              "label": "MAE",
+              "value": 1.89531,
+              "bound": 2.25,
+              "higher_is_better": false,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "market": "goal_intervals",
+          "verdict": "pass",
+          "auc": null,
+          "floor": 0.0,
+          "cause": "ok",
+          "reason": "MAE=1.8953",
+          "metrics": [
+            {
+              "label": "MAE",
+              "value": 1.89531,
+              "bound": 2.25,
+              "higher_is_better": false,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "market": "exact_score",
+          "verdict": "pass",
+          "auc": null,
+          "floor": 0.0,
+          "cause": "ok",
+          "reason": "MAE=1.8953",
+          "metrics": [
+            {
+              "label": "MAE",
+              "value": 1.89531,
+              "bound": 2.25,
+              "higher_is_better": false,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    "nba": {
+      "passed": true,
+      "judged": true,
+      "enabled": true,
+      "n_test": 413,
+      "headline": "barrière franchie",
+      "checks": [
+        {
+          "market": "moneyline",
+          "verdict": "pass",
+          "auc": 0.6841191649073424,
+          "floor": 0.58,
+          "cause": "ok",
+          "reason": "AUC=0.6841",
+          "metrics": [
+            {
+              "label": "AUC",
+              "value": 0.684119,
+              "bound": 0.58,
+              "higher_is_better": true,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

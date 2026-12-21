@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-14T20:35:51+00:00",
-  "run_number": "51",
-  "run_id": "49385420729",
+  "checked_at": "2026-12-21T11:40:12+00:00",
+  "run_number": "52",
+  "run_id": "50791555522",
   "sport": "both",
   "passed": true,
   "blocked": {},
@@ -10,20 +10,20 @@
       "passed": true,
       "judged": true,
       "enabled": true,
-      "n_test": 1039,
+      "n_test": 1338,
       "headline": "barrière franchie",
       "checks": [
         {
           "market": "moneyline",
           "verdict": "pass",
-          "auc": 0.6243506228832714,
+          "auc": 0.6279780071863463,
           "floor": 0.55,
           "cause": "ok",
-          "reason": "AUC=0.6244",
+          "reason": "AUC=0.6280",
           "metrics": [
             {
               "label": "AUC",
-              "value": 0.624351,
+              "value": 0.627978,
               "bound": 0.55,
               "higher_is_better": true,
               "ok": true
@@ -36,18 +36,18 @@
           "auc": null,
           "floor": 0.0,
           "cause": "ok",
-          "reason": "MAE=1.8782 · R²=-0.0605",
+          "reason": "MAE=1.8953 · R²=-0.0589",
           "metrics": [
             {
               "label": "MAE",
-              "value": 1.878216,
+              "value": 1.89531,
               "bound": 2.25,
               "higher_is_better": false,
               "ok": true
             },
             {
               "label": "R²",
-              "value": -0.06054,
+              "value": -0.058912,
               "bound": -0.15,
               "higher_is_better": true,
               "ok": true
@@ -60,11 +60,11 @@
           "auc": null,
           "floor": 0.0,
           "cause": "ok",
-          "reason": "MAE=0.8773",
+          "reason": "MAE=0.7582",
           "metrics": [
             {
               "label": "MAE",
-              "value": 0.877256,
+              "value": 0.758225,
               "bound": 1.2,
               "higher_is_better": false,
               "ok": true
@@ -77,11 +77,11 @@
           "auc": null,
           "floor": 0.0,
           "cause": "ok",
-          "reason": "MAE=1.8782",
+          "reason": "MAE=1.8953",
           "metrics": [
             {
               "label": "MAE",
-              "value": 1.878216,
+              "value": 1.89531,
               "bound": 2.25,
               "higher_is_better": false,
               "ok": true
@@ -94,11 +94,11 @@
           "auc": null,
           "floor": 0.0,
           "cause": "ok",
-          "reason": "MAE=1.8782",
+          "reason": "MAE=1.8953",
           "metrics": [
             {
               "label": "MAE",
-              "value": 1.878216,
+              "value": 1.89531,
               "bound": 2.25,
               "higher_is_better": false,
               "ok": true
@@ -111,11 +111,11 @@
           "auc": null,
           "floor": 0.0,
           "cause": "ok",
-          "reason": "MAE=1.8782",
+          "reason": "MAE=1.8953",
           "metrics": [
             {
               "label": "MAE",
-              "value": 1.878216,
+              "value": 1.89531,
               "bound": 2.25,
               "higher_is_better": false,
               "ok": true
@@ -126,19 +126,27 @@
     },
     "nba": {
       "passed": true,
-      "judged": false,
+      "judged": true,
       "enabled": true,
-      "n_test": 140,
-      "headline": "aucun seuil vérifié : 140 matchs de test, tous les marchés en abstention",
+      "n_test": 413,
+      "headline": "barrière franchie",
       "checks": [
         {
           "market": "moneyline",
-          "verdict": "skip",
-          "auc": 0.7137459150326798,
+          "verdict": "pass",
+          "auc": 0.6841191649073424,
           "floor": 0.58,
-          "cause": "too_few_test_games",
-          "reason": "abstention : 140 matchs de test < 300 requis, mesure trop bruitée pour décider",
-          "metrics": []
+          "cause": "ok",
+          "reason": "AUC=0.6841",
+          "metrics": [
+            {
+              "label": "AUC",
+              "value": 0.684119,
+              "bound": 0.58,
+              "higher_is_better": true,
+              "ok": true
+            }
+          ]
         }
       ]
     }
