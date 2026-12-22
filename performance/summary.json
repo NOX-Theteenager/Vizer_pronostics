@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-22T01:59:13+00:00",
+  "generated_at": "2026-12-22T14:51:44+00:00",
   "min_sample": 20,
   "sports": {
     "nhl": {
       "n_games_predicted": 545,
-      "n_games_settled": 521,
+      "n_games_settled": 525,
       "from": "2026-09-29",
-      "to": "2026-12-21",
+      "to": "2026-12-22",
       "markets": {
         "btts": {
-          "n": 521,
-          "accuracy": 0.906,
-          "brier": 0.1718,
-          "log_loss": 0.3154,
+          "n": 525,
+          "accuracy": 0.9067,
+          "brier": 0.1707,
+          "log_loss": 0.3139,
           "calibration": [
             {
               "from": 0.8,
               "to": 0.9,
-              "n": 514,
-              "actual": 0.9066
+              "n": 518,
+              "actual": 0.9073
             },
             {
               "from": 0.9,
@@ -43,36 +43,36 @@
           ]
         },
         "goal_intervals": {
-          "n": 401,
-          "accuracy": 0.3441,
-          "brier": 0.7568,
-          "log_loss": 1.4817,
+          "n": 404,
+          "accuracy": 0.3465,
+          "brier": 0.7565,
+          "log_loss": 1.4815,
           "calibration": [
             {
               "from": 0.3,
               "to": 0.4,
-              "n": 400,
-              "actual": 0.3425
+              "n": 403,
+              "actual": 0.3449
             }
           ]
         },
         "moneyline": {
-          "n": 521,
-          "accuracy": 0.5854,
-          "brier": 0.4764,
-          "log_loss": 0.6694,
+          "n": 525,
+          "accuracy": 0.5848,
+          "brier": 0.4782,
+          "log_loss": 0.6712,
           "calibration": [
             {
               "from": 0.5,
               "to": 0.6,
-              "n": 367,
-              "actual": 0.5422
+              "n": 369,
+              "actual": 0.5447
             },
             {
               "from": 0.6,
               "to": 0.7,
-              "n": 133,
-              "actual": 0.6842
+              "n": 135,
+              "actual": 0.6741
             },
             {
               "from": 0.7,
@@ -83,44 +83,44 @@
           ]
         },
         "p1_btts": {
-          "n": 521,
-          "accuracy": 0.62,
-          "brier": 0.4803,
-          "log_loss": 0.6743,
+          "n": 525,
+          "accuracy": 0.621,
+          "brier": 0.4796,
+          "log_loss": 0.6736,
           "calibration": [
             {
               "from": 0.6,
               "to": 0.7,
-              "n": 520,
-              "actual": 0.6192
+              "n": 524,
+              "actual": 0.6202
             }
           ]
         },
         "p1_total": {
-          "n": 521,
-          "accuracy": 0.4645,
+          "n": 525,
+          "accuracy": 0.4667,
           "brier": 0.502,
-          "log_loss": 0.6952,
+          "log_loss": 0.6951,
           "calibration": [
             {
               "from": 0.5,
               "to": 0.6,
-              "n": 521,
-              "actual": 0.4645
+              "n": 525,
+              "actual": 0.4667
             }
           ]
         },
         "p1_winner": {
-          "n": 521,
-          "accuracy": 0.3762,
-          "brier": 0.663,
-          "log_loss": 1.0932,
+          "n": 525,
+          "accuracy": 0.3752,
+          "brier": 0.6631,
+          "log_loss": 1.0934,
           "calibration": [
             {
               "from": 0.3,
               "to": 0.4,
-              "n": 481,
-              "actual": 0.3763
+              "n": 485,
+              "actual": 0.3753
             },
             {
               "from": 0.4,
@@ -131,15 +131,15 @@
           ]
         },
         "total": {
-          "n": 459,
+          "n": 463,
           "accuracy": 0.4946,
-          "brier": 0.501,
-          "log_loss": 0.6942,
+          "brier": 0.5012,
+          "log_loss": 0.6944,
           "calibration": [
             {
               "from": 0.5,
               "to": 0.6,
-              "n": 453,
+              "n": 457,
               "actual": 0.4967
             },
             {
@@ -153,67 +153,67 @@
       },
       "levels": {
         "p1_total": {
-          "n": 521,
+          "n": 525,
           "mean_predicted": 1.667,
-          "mean_actual": 1.837,
-          "bias": -0.17,
-          "mae": 1.032,
-          "sd": 1.284,
+          "mean_actual": 1.842,
+          "bias": -0.175,
+          "mae": 1.036,
+          "sd": 1.288,
           "stderr": 0.056,
-          "z": -3.03
+          "z": -3.12
         },
         "total": {
-          "n": 459,
+          "n": 463,
           "mean_predicted": 5.738,
-          "mean_actual": 6.309,
-          "bias": -0.571,
-          "mae": 1.95,
-          "sd": 2.433,
-          "stderr": 0.114,
-          "z": -5.03
+          "mean_actual": 6.32,
+          "bias": -0.581,
+          "mae": 1.952,
+          "sd": 2.438,
+          "stderr": 0.113,
+          "z": -5.13
         }
       },
       "levels_recent": {
         "p1_total": {
-          "n": 149,
+          "n": 153,
           "mean_predicted": 1.657,
-          "mean_actual": 1.919,
-          "bias": -0.263,
-          "mae": 1.124,
-          "sd": 1.379,
-          "stderr": 0.113,
-          "z": -2.32
+          "mean_actual": 1.935,
+          "bias": -0.277,
+          "mae": 1.133,
+          "sd": 1.39,
+          "stderr": 0.112,
+          "z": -2.47
         },
         "total": {
-          "n": 149,
-          "mean_predicted": 5.744,
-          "mean_actual": 6.349,
-          "bias": -0.605,
-          "mae": 1.938,
-          "sd": 2.405,
-          "stderr": 0.197,
-          "z": -3.07
+          "n": 153,
+          "mean_predicted": 5.745,
+          "mean_actual": 6.379,
+          "bias": -0.634,
+          "mae": 1.946,
+          "sd": 2.422,
+          "stderr": 0.196,
+          "z": -3.24
         }
       },
       "level_window_days": 21,
       "value_bets": {
-        "n": 286,
+        "n": 287,
         "won": 113,
-        "hit_rate": 0.3951,
-        "avg_edge": 0.0919,
-        "roi_flat": -0.1656,
-        "roi_kelly": -0.1706,
-        "avg_disagreement": 0.1006
+        "hit_rate": 0.3937,
+        "avg_edge": 0.0918,
+        "roi_flat": -0.1685,
+        "roi_kelly": -0.1723,
+        "avg_disagreement": 0.1005
       },
       "value_bets_by_market": {
         "moneyline": {
-          "n": 179,
+          "n": 180,
           "won": 72,
-          "hit_rate": 0.4022,
+          "hit_rate": 0.4,
           "avg_edge": 0.0793,
-          "roi_flat": -0.116,
-          "roi_kelly": -0.1587,
-          "avg_disagreement": 0.0825
+          "roi_flat": -0.1209,
+          "roi_kelly": -0.1621,
+          "avg_disagreement": 0.0826
         },
         "total": {
           "n": 107,
@@ -228,27 +228,27 @@
     },
     "nba": {
       "n_games_predicted": 376,
-      "n_games_settled": 351,
+      "n_games_settled": 361,
       "from": "2026-10-14",
-      "to": "2026-12-21",
+      "to": "2026-12-22",
       "markets": {
         "away_team_total": {
-          "n": 351,
-          "accuracy": 0.5812,
-          "brier": 0.4996,
-          "log_loss": 0.7022,
+          "n": 361,
+          "accuracy": 0.5817,
+          "brier": 0.499,
+          "log_loss": 0.7013,
           "calibration": [
             {
               "from": 0.5,
               "to": 0.6,
-              "n": 127,
-              "actual": 0.4961
+              "n": 132,
+              "actual": 0.5
             },
             {
               "from": 0.6,
               "to": 0.7,
-              "n": 106,
-              "actual": 0.6038
+              "n": 110,
+              "actual": 0.6
             },
             {
               "from": 0.7,
@@ -259,8 +259,8 @@
             {
               "from": 0.8,
               "to": 0.9,
-              "n": 41,
-              "actual": 0.6829
+              "n": 42,
+              "actual": 0.6905
             },
             {
               "from": 0.9,
@@ -271,22 +271,22 @@
           ]
         },
         "home_team_total": {
-          "n": 351,
-          "accuracy": 0.5442,
-          "brier": 0.5439,
-          "log_loss": 0.7484,
+          "n": 361,
+          "accuracy": 0.554,
+          "brier": 0.5396,
+          "log_loss": 0.7438,
           "calibration": [
             {
               "from": 0.5,
               "to": 0.6,
-              "n": 117,
-              "actual": 0.5983
+              "n": 124,
+              "actual": 0.6129
             },
             {
               "from": 0.6,
               "to": 0.7,
-              "n": 119,
-              "actual": 0.4958
+              "n": 122,
+              "actual": 0.5082
             },
             {
               "from": 0.7,
@@ -303,22 +303,22 @@
           ]
         },
         "win": {
-          "n": 351,
-          "accuracy": 0.5897,
-          "brier": 0.5089,
-          "log_loss": 0.7244,
+          "n": 361,
+          "accuracy": 0.5928,
+          "brier": 0.5067,
+          "log_loss": 0.7213,
           "calibration": [
             {
               "from": 0.5,
               "to": 0.6,
-              "n": 109,
-              "actual": 0.5321
+              "n": 111,
+              "actual": 0.5405
             },
             {
               "from": 0.6,
               "to": 0.7,
-              "n": 87,
-              "actual": 0.5632
+              "n": 94,
+              "actual": 0.5638
             },
             {
               "from": 0.7,
@@ -329,8 +329,8 @@
             {
               "from": 0.8,
               "to": 0.9,
-              "n": 32,
-              "actual": 0.625
+              "n": 33,
+              "actual": 0.6364
             },
             {
               "from": 0.9,
@@ -343,96 +343,96 @@
       },
       "levels": {
         "away_team_total": {
-          "n": 351,
-          "mean_predicted": 114.283,
-          "mean_actual": 112.137,
-          "bias": 2.146,
-          "mae": 9.914,
-          "sd": 12.02,
-          "stderr": 0.642,
-          "z": 3.34
+          "n": 361,
+          "mean_predicted": 114.163,
+          "mean_actual": 112.006,
+          "bias": 2.157,
+          "mae": 9.898,
+          "sd": 11.977,
+          "stderr": 0.63,
+          "z": 3.42
         },
         "home_team_total": {
-          "n": 351,
-          "mean_predicted": 116.047,
-          "mean_actual": 113.425,
-          "bias": 2.623,
-          "mae": 10.09,
-          "sd": 12.154,
-          "stderr": 0.649,
-          "z": 4.04
+          "n": 361,
+          "mean_predicted": 115.967,
+          "mean_actual": 113.352,
+          "bias": 2.615,
+          "mae": 10.062,
+          "sd": 12.168,
+          "stderr": 0.64,
+          "z": 4.08
         },
         "total": {
-          "n": 351,
-          "mean_predicted": 229.645,
-          "mean_actual": 225.561,
-          "bias": 4.083,
-          "mae": 15.274,
-          "sd": 18.721,
-          "stderr": 0.999,
-          "z": 4.09
+          "n": 361,
+          "mean_predicted": 229.465,
+          "mean_actual": 225.357,
+          "bias": 4.107,
+          "mae": 15.238,
+          "sd": 18.64,
+          "stderr": 0.981,
+          "z": 4.19
         }
       },
       "levels_recent": {
         "away_team_total": {
-          "n": 122,
-          "mean_predicted": 113.924,
-          "mean_actual": 111.975,
-          "bias": 1.949,
-          "mae": 8.967,
-          "sd": 11.045,
-          "stderr": 1.0,
-          "z": 1.95
+          "n": 132,
+          "mean_predicted": 113.623,
+          "mean_actual": 111.629,
+          "bias": 1.994,
+          "mae": 8.996,
+          "sd": 10.994,
+          "stderr": 0.957,
+          "z": 2.08
         },
         "home_team_total": {
-          "n": 122,
-          "mean_predicted": 115.376,
-          "mean_actual": 112.754,
-          "bias": 2.622,
-          "mae": 9.551,
-          "sd": 11.712,
-          "stderr": 1.06,
-          "z": 2.47
+          "n": 132,
+          "mean_predicted": 115.206,
+          "mean_actual": 112.606,
+          "bias": 2.6,
+          "mae": 9.516,
+          "sd": 11.783,
+          "stderr": 1.026,
+          "z": 2.54
         },
         "total": {
-          "n": 122,
-          "mean_predicted": 228.578,
-          "mean_actual": 224.73,
-          "bias": 3.848,
-          "mae": 14.02,
-          "sd": 17.401,
-          "stderr": 1.575,
-          "z": 2.44
+          "n": 132,
+          "mean_predicted": 228.167,
+          "mean_actual": 224.235,
+          "bias": 3.932,
+          "mae": 14.016,
+          "sd": 17.269,
+          "stderr": 1.503,
+          "z": 2.62
         }
       },
       "level_window_days": 21,
       "value_bets": {
-        "n": 129,
-        "won": 59,
-        "hit_rate": 0.4574,
-        "avg_edge": 0.075,
-        "roi_flat": 0.0102,
-        "roi_kelly": -0.0335,
-        "avg_disagreement": 0.0855
+        "n": 133,
+        "won": 62,
+        "hit_rate": 0.4662,
+        "avg_edge": 0.0754,
+        "roi_flat": 0.0468,
+        "roi_kelly": 0.0086,
+        "avg_disagreement": 0.0858
       },
       "value_bets_by_market": {
         "moneyline": {
-          "n": 89,
-          "won": 38,
-          "hit_rate": 0.427,
-          "avg_edge": 0.0742,
-          "roi_flat": 0.0089,
-          "roi_kelly": -0.0166,
-          "avg_disagreement": 0.0821
+          "n": 92,
+          "won": 40,
+          "hit_rate": 0.4348,
+          "avg_edge": 0.0746,
+          "roi_flat": 0.0515,
+          "roi_kelly": 0.0295,
+          "avg_disagreement": 0.0823
         },
         "total": {
-          "n": 40,
-          "won": 21,
-          "hit_rate": 0.525,
-          "avg_edge": 0.0767,
-          "roi_flat": 0.0132,
-          "roi_kelly": -0.0737,
-          "avg_disagreement": 0.0931
+          "n": 41,
+          "won": 22,
+          "hit_rate": 0.5366,
+          "avg_edge": 0.0772,
+          "roi_flat": 0.0361,
+          "roi_kelly": -0.0411,
+          "avg_disagreement": 0.0937
         }
       }
     }
