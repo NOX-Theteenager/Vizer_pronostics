@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:51:44+00:00",
+  "generated_at": "2026-12-23T00:12:36+00:00",
   "window_days": 45,
   "thresholds": {
     "min_sample": 12,
@@ -12,36 +12,36 @@
       {
         "market": "moneyline",
         "status": "imbalanced",
-        "n": 96,
+        "n": 100,
         "counts": {
-          "away": 87,
-          "home": 9
+          "away": 90,
+          "home": 10
         },
         "dominant": "away",
-        "minority": 9,
+        "minority": 10,
         "withhold": null,
         "level_bias": null,
         "level_z": null,
         "from": "2026-11-08",
         "to": "2026-12-23",
-        "reason": "87 paris sur 96 du même côté (« away ») : le rendement affiché dépend surtout de ce sens."
+        "reason": "90 paris sur 100 du même côté (« away ») : le rendement affiché dépend surtout de ce sens."
       },
       {
         "market": "total",
         "status": "withheld",
-        "n": 257,
+        "n": 253,
         "counts": {
           "over": 7,
-          "under": 250
+          "under": 246
         },
         "dominant": "under",
         "minority": 7,
         "withhold": "under",
-        "level_bias": -0.634,
-        "level_z": -3.24,
+        "level_bias": -0.688,
+        "level_z": -3.48,
         "from": "2026-11-08",
         "to": "2026-12-23",
-        "reason": "250 paris sur 257 du même côté (« under »), et le modèle annonce 0.63 de moins que ce qui arrive (3.2 écarts-types) : le décalage de niveau explique le sens des paris."
+        "reason": "246 paris sur 253 du même côté (« under »), et le modèle annonce 0.69 de moins que ce qui arrive (3.5 écarts-types) : le décalage de niveau explique le sens des paris."
       }
     ],
     "nba": [
@@ -73,8 +73,8 @@
         "dominant": "over",
         "minority": 14,
         "withhold": null,
-        "level_bias": 3.932,
-        "level_z": 2.62,
+        "level_bias": 4.088,
+        "level_z": 2.61,
         "from": "2026-11-09",
         "to": "2026-12-22",
         "reason": "55 paris, répartition over 41 / under 14."
