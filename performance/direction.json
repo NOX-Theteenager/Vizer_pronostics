@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:13:51+00:00",
+  "generated_at": "2026-12-30T14:57:30+00:00",
   "window_days": 45,
   "thresholds": {
     "min_sample": 12,
@@ -14,70 +14,70 @@
         "status": "imbalanced",
         "n": 97,
         "counts": {
-          "away": 85,
-          "home": 12
+          "away": 86,
+          "home": 11
         },
         "dominant": "away",
-        "minority": 12,
+        "minority": 11,
         "withhold": null,
         "level_bias": null,
         "level_z": null,
         "from": "2026-11-16",
         "to": "2026-12-31",
-        "reason": "85 paris sur 97 du même côté (« away ») : le rendement affiché dépend surtout de ce sens."
+        "reason": "86 paris sur 97 du même côté (« away ») : le rendement affiché dépend surtout de ce sens."
       },
       {
         "market": "total",
         "status": "withheld",
-        "n": 252,
+        "n": 250,
         "counts": {
           "over": 7,
-          "under": 245
+          "under": 243
         },
         "dominant": "under",
         "minority": 7,
         "withhold": "under",
-        "level_bias": -0.562,
-        "level_z": -2.97,
+        "level_bias": -0.65,
+        "level_z": -3.59,
         "from": "2026-11-16",
         "to": "2026-12-31",
-        "reason": "245 paris sur 252 du même côté (« under »), et le modèle annonce 0.56 de moins que ce qui arrive (3.0 écarts-types) : le décalage de niveau explique le sens des paris."
+        "reason": "243 paris sur 250 du même côté (« under »), et le modèle annonce 0.65 de moins que ce qui arrive (3.6 écarts-types) : le décalage de niveau explique le sens des paris."
       }
     ],
     "nba": [
       {
         "market": "moneyline",
         "status": "ok",
-        "n": 89,
+        "n": 91,
         "counts": {
           "away": 46,
-          "home": 43
+          "home": 45
         },
         "dominant": "away",
-        "minority": 43,
+        "minority": 45,
         "withhold": null,
         "level_bias": null,
         "level_z": null,
         "from": "2026-11-16",
         "to": "2026-12-31",
-        "reason": "89 paris, répartition away 46 / home 43."
+        "reason": "91 paris, répartition away 46 / home 45."
       },
       {
         "market": "total",
         "status": "ok",
-        "n": 56,
+        "n": 57,
         "counts": {
-          "over": 37,
+          "over": 38,
           "under": 19
         },
         "dominant": "over",
         "minority": 19,
         "withhold": null,
-        "level_bias": 3.3,
-        "level_z": 2.03,
+        "level_bias": 3.094,
+        "level_z": 1.96,
         "from": "2026-11-16",
-        "to": "2026-12-30",
-        "reason": "56 paris, répartition over 37 / under 19."
+        "to": "2026-12-31",
+        "reason": "57 paris, répartition over 38 / under 19."
       }
     ]
   }
